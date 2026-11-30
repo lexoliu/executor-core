@@ -48,7 +48,7 @@ optional = true
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies.compio]
 git = "https://github.com/lexoliu/compio"
-branch = "skyzen"
+branch = "skyzen-0.20"
 default-features = false
 features = ["dispatcher", "runtime"]
 optional = true
